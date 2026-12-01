@@ -20,20 +20,20 @@ body {
 
 /* Matin (6h - 12h) */
 .morning {
-   
+   background-color: orange;
 }
 
 /* Après-midi (12h - 18h) */
 .afternoon {
-   
+    background-color: lightblue;
 }
 
 /* Soir (18h - 21h) */
 .evening {
-   
+   background-color: darkblue;
 }
 
 /* Nuit (21h - 6h) */
 .night {
-   
+   background-color: black;
 }
